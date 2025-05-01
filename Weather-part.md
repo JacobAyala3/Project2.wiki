@@ -1,6 +1,5 @@
-Purpose
-
-Introduces environmental events to make the simulation dynamic. Adds realism and random obstacles to growth.
+Purpose:
+The Simulation component handles the simulation timeline by calling growth and weather functions step by step. As a component the Simulation controls the loop flow while it directs both the Region and Weather components without maintaining internal data structures. Temporary flags (such as slowedGrowth) impact program behavior according to weather conditions through the simulation while the program prints data at predefined times.
 
 Data Storage
 
