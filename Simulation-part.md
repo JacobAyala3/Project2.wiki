@@ -1,5 +1,5 @@
 Purpose:
-Controls the simulation, processes time steps, creates weather, and prints final state output.
+The Weather component operates through the WeatherEvent enum class that defines three weather conditions as NONE, TORNADO, and HEATWAVE. The system employs time-based seeding of random number generation for the selection of weather events at periodic simulation steps. The system stores no permanent information since it creates decisions and settles each situation during individual time intervals.
 
 Functionality:
 Reads configuration from file
